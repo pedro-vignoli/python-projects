@@ -26,8 +26,8 @@ Hands-on Python projects built during the 2nd semester of 2026 in the Technology
 ## How to run
 
 ```bash
-git clone https://github.com/pedro-vignoli/Projetos-Python.git
-cd Projetos-Python
+git clone https://github.com/pedro-vignoli/python-projects.git
+cd python-projects
 pip install -r requirements.txt
 ```
 
@@ -45,7 +45,7 @@ The two AI projects need an OpenRouter API key in the `OPENROUTER_API_KEY` envir
 ## Structure
 
 ```
-Projetos-Python/
+python-projects/
 |-- agente-ia/
 |-- assistente-ia/
 |-- criptografia/

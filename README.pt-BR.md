@@ -26,8 +26,8 @@ Projetos práticos em Python feitos no 2º semestre de 2026 do curso de Tecnolog
 ## Como executar
 
 ```bash
-git clone https://github.com/pedro-vignoli/Projetos-Python.git
-cd Projetos-Python
+git clone https://github.com/pedro-vignoli/python-projects.git
+cd python-projects
 pip install -r requirements.txt
 ```
 
@@ -45,7 +45,7 @@ Os dois projetos de IA precisam de uma chave do OpenRouter na variável de ambie
 ## Estrutura
 
 ```
-Projetos-Python/
+python-projects/
 |-- agente-ia/
 |-- assistente-ia/
 |-- criptografia/
