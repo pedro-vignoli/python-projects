@@ -1,6 +1,6 @@
 **English** | [Português](#português)
 
-# Projeto Criptografia
+# Criptografia
 
 Interactive terminal program based on the Caesar cipher.
 

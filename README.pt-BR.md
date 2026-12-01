@@ -26,10 +26,10 @@ Projetos práticos em Python feitos no 2º semestre de 2026 do curso de Tecnolog
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [Projeto Agente IA](projeto-agente-ia) | Assistente de terminal que usa function calling para executar ferramentas locais em Python (hora atual) | Python, OpenRouter |
-| [Projeto Assistente IA](projeto-assistente-ia) | Chatbot de terminal com persona de professor de programação e histórico de conversa | Python, OpenRouter |
-| [Projeto Criptografia](projeto-criptografia) | Cifra de César: criptografa com chave personalizada e descriptografa por força bruta | Python |
-| [Projeto Jogo do Adivinha](projeto-jogo-adivinha) | Jogo de adivinhar número com dicas e recorde de tentativas | Python |
+| [Agente IA](agente-ia) | Assistente de terminal que usa function calling para executar ferramentas locais em Python (hora atual) | Python, OpenRouter |
+| [Assistente IA](assistente-ia) | Chatbot de terminal com persona de professor de programação e histórico de conversa | Python, OpenRouter |
+| [Criptografia](criptografia) | Cifra de César: criptografa com chave personalizada e descriptografa por força bruta | Python |
+| [Jogo do Adivinha](jogo-adivinha) | Jogo de adivinhar número com dicas e recorde de tentativas | Python |
 
 ---
 
@@ -44,7 +44,7 @@ pip install -r requirements.txt
 Rode qualquer projeto a partir da sua pasta:
 
 ```bash
-cd projeto-criptografia
+cd criptografia
 python main.py
 ```
 
@@ -56,10 +56,10 @@ Os dois projetos de IA precisam de uma chave do OpenRouter na variável de ambie
 
 ```
 Projetos-Python/
-|-- projeto-agente-ia/
-|-- projeto-assistente-ia/
-|-- projeto-criptografia/
-|-- projeto-jogo-adivinha/
+|-- agente-ia/
+|-- assistente-ia/
+|-- criptografia/
+|-- jogo-adivinha/
 |-- requirements.txt
 |-- README.md
 `-- README.pt-BR.md

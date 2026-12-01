@@ -1,6 +1,6 @@
 **English** | [Português](#português)
 
-# Projeto Assistente IA
+# Assistente IA
 
 Terminal chatbot built on the OpenRouter API with a programming-teacher persona: patient, didactic and focused on good practices.
 

@@ -1,6 +1,6 @@
 **English** | [Português](#português)
 
-# Projeto Agente IA
+# Agente IA
 
 Terminal assistant built on the OpenRouter API that uses function calling. The model can ask the program to run a local Python function (`obter_hora_atual`) and use the result in its answer.
 

@@ -26,10 +26,10 @@ Hands-on Python projects built during the 2nd semester of 2026 in the Technology
 
 | Project | Description | Stack |
 |---|---|---|
-| [Projeto Agente IA](projeto-agente-ia) | Terminal assistant that uses function calling to run local Python tools (current time) | Python, OpenRouter |
-| [Projeto Assistente IA](projeto-assistente-ia) | Terminal chatbot with a patient programming-teacher persona and conversation history | Python, OpenRouter |
-| [Projeto Criptografia](projeto-criptografia) | Caesar cipher: encrypt with a custom key and decrypt by brute force | Python |
-| [Projeto Jogo do Adivinha](projeto-jogo-adivinha) | Number guessing game with hints and a best-score record | Python |
+| [Agente IA](agente-ia) | Terminal assistant that uses function calling to run local Python tools (current time) | Python, OpenRouter |
+| [Assistente IA](assistente-ia) | Terminal chatbot with a patient programming-teacher persona and conversation history | Python, OpenRouter |
+| [Criptografia](criptografia) | Caesar cipher: encrypt with a custom key and decrypt by brute force | Python |
+| [Jogo do Adivinha](jogo-adivinha) | Number guessing game with hints and a best-score record | Python |
 
 ---
 
@@ -44,7 +44,7 @@ pip install -r requirements.txt
 Run any project from its folder:
 
 ```bash
-cd projeto-criptografia
+cd criptografia
 python main.py
 ```
 
@@ -56,10 +56,10 @@ The two AI projects need an OpenRouter API key in the `OPENROUTER_API_KEY` envir
 
 ```
 Projetos-Python/
-|-- projeto-agente-ia/
-|-- projeto-assistente-ia/
-|-- projeto-criptografia/
-|-- projeto-jogo-adivinha/
+|-- agente-ia/
+|-- assistente-ia/
+|-- criptografia/
+|-- jogo-adivinha/
 |-- requirements.txt
 |-- README.md
 `-- README.pt-BR.md

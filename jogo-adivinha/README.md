@@ -1,6 +1,6 @@
 **English** | [Português](#português)
 
-# Projeto Jogo do Adivinha
+# Jogo do Adivinha
 
 Terminal number guessing game. The program picks a number from 1 to 100 and you guess until you get it, with a hint after each try.
 
